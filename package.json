@@ -1,6 +1,6 @@
 {
   "name": "@pureskillgg/mlabs-health",
-  "version": "3.0.3",
+  "version": "3.0.4",
   "description": "Health monitor for microservices.",
   "type": "module",
   "main": "index.js",
